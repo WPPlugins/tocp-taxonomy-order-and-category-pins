@@ -1,0 +1,28 @@
+{
+	"name": "tocp-taxonomy-order-and-category-pins",
+	"private": true,
+	"license": "GPL-2.0-or-later",
+	"scripts": {
+		"build": "wp-scripts build order=./src/order/index.js editor=./src/editor/index.js pinned=./src/pinned/index.js",
+		"start": "wp-scripts start order=./src/order/index.js editor=./src/editor/index.js pinned=./src/pinned/index.js",
+		"lint:js": "wp-scripts lint-js src",
+		"zip": "bin/build-zip.sh"
+	},
+	"devDependencies": {
+		"@wordpress/scripts": "^37.2.0"
+	},
+	"dependencies": {
+		"@wordpress/a11y": "^5.2.0",
+		"@wordpress/api-fetch": "^8.2.0",
+		"@wordpress/block-editor": "^20.1.0",
+		"@wordpress/components": "^45.0.0",
+		"@wordpress/compose": "^9.2.0",
+		"@wordpress/data": "^11.2.0",
+		"@wordpress/element": "^10.2.0",
+		"@wordpress/hooks": "^5.2.0",
+		"@wordpress/html-entities": "^5.2.0",
+		"@wordpress/i18n": "^7.2.0",
+		"@wordpress/plugins": "^8.2.0",
+		"@wordpress/url": "^5.2.0"
+	}
+}

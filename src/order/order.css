@@ -1,0 +1,101 @@
+.tocp-order {
+	max-width: 760px;
+}
+
+.tocp-order h2:focus {
+	outline: none;
+}
+
+.tocp-order__crumbs ol {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.25em;
+	margin: 1em 0 0;
+	list-style: none;
+}
+
+.tocp-order__crumbs li {
+	margin: 0;
+}
+
+.tocp-order__crumbs li + li::before {
+	content: "›";
+	margin-right: 0.25em;
+	color: #646970;
+}
+
+.tocp-order__list {
+	margin: 1em 0;
+	padding: 0;
+	list-style: none;
+	border: 1px solid #c3c4c7;
+	background: #fff;
+}
+
+.tocp-order__item {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+	margin: 0;
+	padding: 8px 12px;
+	border-bottom: 1px solid #f0f0f1;
+}
+
+.tocp-order__item:last-child {
+	border-bottom: 0;
+}
+
+.tocp-order__item.is-dragging {
+	background: #f0f6fc;
+	outline: 2px dashed #2271b1;
+	outline-offset: -2px;
+}
+
+.tocp-order__handle {
+	cursor: grab;
+	color: #8c8f94;
+	font-size: 18px;
+	line-height: 1;
+}
+
+.tocp-order__name {
+	flex: 1;
+	min-width: 0;
+	font-weight: 600;
+	overflow-wrap: anywhere;
+}
+
+.tocp-order__count {
+	color: #646970;
+	white-space: nowrap;
+}
+
+.tocp-order__inside {
+	min-width: 7em;
+	text-align: end;
+}
+
+.tocp-order__notice:focus {
+	outline: 2px solid #2271b1;
+	outline-offset: 2px;
+}
+
+.tocp-order__actions {
+	display: flex;
+	gap: 4px;
+}
+
+.tocp-order__status {
+	color: #646970;
+}
+
+@media (max-width: 600px) {
+	.tocp-order__item {
+		flex-wrap: wrap;
+	}
+
+	.tocp-order__count {
+		order: 3;
+		width: 100%;
+	}
+}
